@@ -12,6 +12,7 @@ La página es responsive: se adapta a computador y celular.
 ## Enlaces
 
 - **Portafolio publicado:** https://yulianadurangoh.github.io/portafolio/
+- **Repositorio del portafolio:** https://github.com/yulianadurangoh/portafolio
 
 ### Desarrollo · Actividades individuales
 
@@ -19,6 +20,10 @@ La página es responsive: se adapta a computador y celular.
 - **Ejercicio Bootstrap:** https://yulianadurangoh.github.io/ejercicio-bootstrap/
 - **Hoja de vida:** https://yulianadurangoh.github.io/hoja-de-vida/
 - **Sección de conferencistas:** https://yulianadurangoh.github.io/Conferencistas/
+- **Página de hamburguesas:** https://yulianadurangoh.github.io/pagina-hamburguesas/
+- **Marcador de tenis:** https://yulianadurangoh.github.io/marcador-de-tenis/
+- **Actividad DOM (código):** https://github.com/yulianadurangoh/actividad-DOM
+- **10 colecciones en Postman (código):** https://github.com/yulianadurangoh/10-colecciones-postman
 
 ### Desarrollo · Actividades grupales
 
@@ -34,6 +39,9 @@ La página es responsive: se adapta a computador y celular.
 
 - HTML5
 - CSS3
+- JavaScript
+- Python
+- Bootstrap
 - Google Fonts (Montserrat)
 - Git y GitHub
 - GitHub Pages
